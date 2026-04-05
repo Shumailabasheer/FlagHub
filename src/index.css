@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap');
+
+:root {
+  --primary: #0d6efd;
+}
+
+body {
+  background: linear-gradient(60deg, rgb(233, 212, 204), rgb(153, 147, 140));
+  font-family: serif, sans-serif;
+}
+
+.navbar-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  letter-spacing: -1px;
+}
+
+.country-card {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(13, 110, 253, 0.1);
+}
+
+.country-card:hover {
+  transform: scale(1.06) translateY(-8px);
+  box-shadow: 0 20px 40px rgba(13, 110, 253, 0.25);
+}
+.country-card {
+  background-color: rgb(191, 150, 121);
+  color:rgb(47, 46, 46);}
+
+.flag-img {
+  height: 160px;
+  object-fit: contain;
+  background: #f8f9fa;
+  padding: 15px;
+  animation: flagPop 0.6s ease forwards;
+}
+
+@keyframes flagPop {
+  from { opacity: 0; transform: scale(0.6) rotate(-10deg); }
+  to   { opacity: 1; transform: scale(1) rotate(0); }
+}
+
+.search-input {
+  border-radius: 50px;
+  padding: 14px 24px;
+  font-size: 1.1rem;
+}
+
+.detail-flag {
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+  animation: detailEnter 1s ease;
+}
+
+@keyframes detailEnter {
+  from { opacity: 0; transform: translateY(40px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
